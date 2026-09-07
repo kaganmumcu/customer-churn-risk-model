@@ -1,0 +1,221 @@
+{
+  "data_quality": {
+    "rows": 4000,
+    "columns": 14,
+    "duplicate_customers": 0,
+    "missing_values": 0,
+    "churn_rate": 0.172
+  },
+  "split_sizes": {
+    "train": 2400,
+    "validation": 800,
+    "test": 800
+  },
+  "selected_model": "Logistic regression",
+  "decision_threshold": 0.125,
+  "test_metrics": {
+    "roc_auc": 0.743601,
+    "pr_auc": 0.424166,
+    "brier_score": 0.123665,
+    "accuracy": 0.59125,
+    "precision": 0.268293,
+    "recall": 0.80292,
+    "f1": 0.402194,
+    "true_negatives": 363,
+    "false_positives": 300,
+    "false_negatives": 27,
+    "true_positives": 110
+  },
+  "model_comparison": [
+    {
+      "model": "Random forest",
+      "roc_auc": 0.707682,
+      "pr_auc": 0.340652,
+      "brier_score": 0.130836
+    },
+    {
+      "model": "Logistic regression",
+      "roc_auc": 0.71622,
+      "pr_auc": 0.332695,
+      "brier_score": 0.133553
+    },
+    {
+      "model": "Dummy baseline",
+      "roc_auc": 0.5,
+      "pr_auc": 0.1725,
+      "brier_score": 0.142744
+    }
+  ],
+  "risk_deciles": [
+    {
+      "risk_decile": 1,
+      "customers": 80,
+      "churners": 40,
+      "churn_rate": 0.5,
+      "lift_vs_average": 2.919708
+    },
+    {
+      "risk_decile": 2,
+      "customers": 80,
+      "churners": 18,
+      "churn_rate": 0.225,
+      "lift_vs_average": 1.313869
+    },
+    {
+      "risk_decile": 3,
+      "customers": 80,
+      "churners": 17,
+      "churn_rate": 0.2125,
+      "lift_vs_average": 1.240876
+    },
+    {
+      "risk_decile": 4,
+      "customers": 80,
+      "churners": 16,
+      "churn_rate": 0.2,
+      "lift_vs_average": 1.167883
+    },
+    {
+      "risk_decile": 5,
+      "customers": 80,
+      "churners": 17,
+      "churn_rate": 0.2125,
+      "lift_vs_average": 1.240876
+    },
+    {
+      "risk_decile": 6,
+      "customers": 80,
+      "churners": 11,
+      "churn_rate": 0.1375,
+      "lift_vs_average": 0.80292
+    },
+    {
+      "risk_decile": 7,
+      "customers": 80,
+      "churners": 8,
+      "churn_rate": 0.1,
+      "lift_vs_average": 0.583942
+    },
+    {
+      "risk_decile": 8,
+      "customers": 80,
+      "churners": 5,
+      "churn_rate": 0.0625,
+      "lift_vs_average": 0.364964
+    },
+    {
+      "risk_decile": 9,
+      "customers": 80,
+      "churners": 3,
+      "churn_rate": 0.0375,
+      "lift_vs_average": 0.218978
+    },
+    {
+      "risk_decile": 10,
+      "customers": 80,
+      "churners": 2,
+      "churn_rate": 0.025,
+      "lift_vs_average": 0.145985
+    }
+  ],
+  "segment_performance": [
+    {
+      "contract_type": "Monthly",
+      "customers": 454,
+      "churn_rate": 0.213656,
+      "precision": 0.275316,
+      "recall": 0.896907
+    },
+    {
+      "contract_type": "One year",
+      "customers": 215,
+      "churn_rate": 0.144186,
+      "precision": 0.246914,
+      "recall": 0.645161
+    },
+    {
+      "contract_type": "Two year",
+      "customers": 131,
+      "churn_rate": 0.068702,
+      "precision": 0.230769,
+      "recall": 0.333333
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "contract_type_Two year",
+      "coefficient": -0.992344,
+      "absolute_importance": 0.992344
+    },
+    {
+      "feature": "contract_type_Monthly",
+      "coefficient": 0.902409,
+      "absolute_importance": 0.902409
+    },
+    {
+      "feature": "tenure_months",
+      "coefficient": -0.659192,
+      "absolute_importance": 0.659192
+    },
+    {
+      "feature": "satisfaction_score",
+      "coefficient": -0.394005,
+      "absolute_importance": 0.394005
+    },
+    {
+      "feature": "monthly_charges",
+      "coefficient": 0.376513,
+      "absolute_importance": 0.376513
+    },
+    {
+      "feature": "weekly_usage_hours",
+      "coefficient": -0.355497,
+      "absolute_importance": 0.355497
+    },
+    {
+      "feature": "region_Central",
+      "coefficient": -0.231271,
+      "absolute_importance": 0.231271
+    },
+    {
+      "feature": "late_payments_12m",
+      "coefficient": 0.210854,
+      "absolute_importance": 0.210854
+    },
+    {
+      "feature": "support_tickets_90d",
+      "coefficient": 0.203908,
+      "absolute_importance": 0.203908
+    },
+    {
+      "feature": "contract_type_One year",
+      "coefficient": 0.089474,
+      "absolute_importance": 0.089474
+    },
+    {
+      "feature": "internet_service_Fiber",
+      "coefficient": -0.085819,
+      "absolute_importance": 0.085819
+    },
+    {
+      "feature": "region_Aegean",
+      "coefficient": 0.081695,
+      "absolute_importance": 0.081695
+    },
+    {
+      "feature": "autopay_Yes",
+      "coefficient": -0.078592,
+      "absolute_importance": 0.078592
+    },
+    {
+      "feature": "autopay_No",
+      "coefficient": 0.078131,
+      "absolute_importance": 0.078131
+    },
+    {
+      "feature": "region_Marmara",
+      "coefficient": 0.076673,
+      "absolute_importance": 0.076673
+    }
+  ]
+}
